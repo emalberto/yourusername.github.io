@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elias Alberto — Metallurgist</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a metallurgist working in process control and plant data. It has a hero with a photo and short facts table, a featured project and a grid of project cards with small chart thumbnails, an about section, a career timeline and a contact list. Minimal editorial look with a serif headline on a warm off-white ground, similar to a developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#141413);--card:light-dark(#efede7,#1d1d1b);--ink:light-dark(#161615,#eeede8);--soft:light-dark(#55534e,#a9a7a0);--mute:light-dark(#8b8983,#77756f);--line:light-dark(#e2e0d9,#2b2a27);--btn:light-dark(#161615,#eeede8);--btnink:light-dark(#fff,#141413);--acc:#c8752a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.lbl{font:12px/1.4 "JetBrains Mono",ui-monospace,monospace;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--btn);color:var(--btnink);border-radius:999px;padding:9px 16px;font-weight:500;font-size:13px;min-height:40px}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.sec{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:96px 0;border-top:1px solid var(--line)}
+.sec>.lbl{padding-top:10px}.sec h2{font-size:clamp(30px,4.4vw,42px);line-height:1.08}
+.lead{color:var(--soft);max-width:580px;margin:14px 0 0}
+@media(max-width:760px){.sec{grid-template-columns:1fr;gap:8px;padding:64px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav .name{font-family:Newsreader,serif;font-size:18px}
+nav .links{display:flex;gap:22px;font-size:13px;color:var(--soft)}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="name" href="#top">Elias Alberto</a>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="#contact">Get in touch</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end;padding:64px 0 88px}
+.who{display:flex;gap:12px;align-items:center;margin-bottom:28px}
+.me{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+.who b{display:block;font-weight:500;font-size:14px}.who span{font-size:12px;color:var(--soft)}
+.who span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#3fa55b;margin-right:6px;vertical-align:1px}
+.hero h1{font-size:clamp(40px,6.2vw,64px);line-height:1.04}
+.hero p{color:var(--soft);font-size:16px;max-width:480px;margin:26px 0 28px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.facts{font:12px/1.2 "JetBrains Mono",monospace;display:grid;grid-template-columns:auto 1fr;row-gap:13px;column-gap:20px;margin:0}
+.facts dt{color:var(--mute)}.facts dd{margin:0;text-align:right;color:var(--ink)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:48px 0 64px}}
+</style>
+<header class="wrap hero" id="top">
+  <div>
+    <div class="who"><img class="me" src="data:image/jpeg;base64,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" alt="Elias Alberto" width="44" height="44"><div><b>Elias Alberto</b><span>Open to Metallurgist &amp; Process Control roles</span></div></div>
+    <h1>Data&#8209;driven plant decision making.</h1>
+    <p>My specialty includes building automated reporting pipelines and dashboards that give operations and 
+management visibility of plant performance and KPI tracking, Control logic Support(Regulatory Control and 
+Advanced Process Control) and Control Room Operations.</p>
+    <div class="cta"><a class="btn" href="#work">See the work ↓</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  </div>
+  <dl class="facts">
+    <dt>Profession</dt><dd>Metallurgist</dd>
+    <dt>Focus</dt><dd>Process control·Data Analytics</dd>
+    <dt>Experience</dt><dd>3+ years</dd>
+    <dt>Industry</dt><dd> Minerals & Metals Processing</dd>
+    <dt>based</dt><dd>Solwezi, Zambia</dd>
+  </dl>
+</header>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:48px}
+.shot{background:var(--card);border-radius:10px;padding:22px;aspect-ratio:16/11;display:grid;place-items:center}
+.shot svg{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.16);display:block}
+.feat h3{font-size:32px;line-height:1.1;margin:6px 0 10px}
+.feat .sub{font-family:Newsreader,serif;font-size:19px;margin:0 0 12px}
+.feat p,.card p{color:var(--soft);margin:0 0 12px}
+.tags{font:11px "JetBrains Mono",monospace;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 24px;margin-top:72px}
+.card .shot{aspect-ratio:16/10;padding:14px;margin-bottom:14px}
+.card h3{font-size:22px;line-height:1.15;margin:4px 0 8px}
+.card p{font-size:13.5px}
+.wip{display:inline-block;white-space:nowrap;font:11px Inter,sans-serif;color:var(--acc);border:1px solid currentColor;border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:4px;letter-spacing:0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.feat,.grid{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="work">
+  <span class="lbl">Work</span>
+  <div>
+    <h2>Tools that run on real plants.</h2>
+    <p class="lead">Reporting pipelines, monitoring systems and control work built on a working copper–gold concentrator, plus a hydrometallurgy study and tools I'm developing on simulated circuit data.</p>
+    <div class="feat">
+      <div class="shot" data-t="pipe"></div>
+      <div>
+        <span class="lbl">Featured · Metallurgical accounting</span>
+        <h3>Metallurgical Accounting Reports Automation</h3>
+        <p class="sub">Scheduled, repeatable reporting in place of manual extraction.</p>
+        <p>End-to-end pipeline that moves plant data from PI AF and PI Web API through Python ETL into SQL Server, then out to Power BI for operations and management.</p>
+        <span class="tags">PI AF · PI Web API · Python ETL · SQL Server · Power BI</span>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 40px;margin-top:44px}
+.list{list-style:none;padding:0;margin:8px 0 0;font-size:13.5px}
+.list li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.list li span:last-child{color:var(--mute);font:11px "JetBrains Mono",monospace;text-align:right}
+.list small{display:block;color:var(--mute);font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:3px 10px;font:11px "JetBrains Mono",monospace}
+.idc{display:flex;gap:14px;align-items:center;margin-top:28px}
+.idc img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+.idc b{display:block;font-weight:500}.idc span{font-size:12px;color:var(--soft);display:block}
+@media(max-width:640px){.about{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="about">
+  <span class="lbl">About</span>
+  <div>
+    <h2>Plant knowledge with data engineering.</h2>
+    <p class="lead">I went from Process Intern to Junior Metallurgist at one of Africa's largest copper–gold operations. I've worked across crushing, SAG and ball milling, hydrocyclone classification, gravity concentration, flotation, thickening and hydrometallurgy.</p>
+    <p class="lead">My specialty is automated reporting pipelines and dashboards for plant performance and KPI tracking, control logic (regulatory and advanced process control) and control room operations.</p>
+    <div class="idc"><img src="data:image/jpeg;base64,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" alt="Elias Alberto" width="72" height="72"><div><b>Elias Alberto</b><span>Metallurgist · Process Control · Process Operations</span><span>Harare, Zimbabwe</span></div></div>
+    <div class="about">
+      <div><span class="lbl">Key skills</span><ul class="list" id="focus"></ul></div>
+      <div><span class="lbl">Education &amp; certifications</span><ul class="list" id="edu"></ul></div>
+      <div><span class="lbl">Process control &amp; historian</span><div class="chips" id="plant"></div></div>
+      <div><span class="lbl">Data, reporting &amp; cloud</span><div class="chips" id="stack"></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.job{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;padding:30px 0;border-top:1px solid var(--line)}
+.job:first-child{margin-top:40px}
+.job h3{font-family:Inter,sans-serif;font-weight:600;font-size:16px;letter-spacing:0}
+.job .co{color:var(--soft);font-size:13px;margin:2px 0 10px}
+.job ul{margin:0;padding-left:16px;color:var(--soft);font-size:13.5px}
+.job li{margin:4px 0}
+.now{font:500 11px Inter,sans-serif;border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="wrap sec" id="experience">
+  <span class="lbl">Experience</span>
+  <div>
+    <h2>From intern to process control.</h2>
+    <p class="lead">Each role brought me closer to the loop: testing the ore, running the plant, then improving how it's measured and controlled.</p>
+    <div id="jobs"></div>
+  </div>
+</section>
+
+<style>
+.cl{list-style:none;padding:0;margin:44px 0 0;max-width:520px;font-size:13.5px}
+.cl li{display:grid;grid-template-columns:90px minmax(0,1fr);padding:11px 0;border-top:1px solid var(--line)}
+.cl li:last-child{border-bottom:1px solid var(--line)}
+.cl a{overflow-wrap:anywhere}.cl a:hover{color:var(--acc)}
+footer{padding:40px 0 60px;color:var(--mute);font-size:12px}
+</style>
+<section class="wrap sec" id="contact">
+  <span class="lbl">Contact</span>
+  <div>
+    <h2>Let's talk about your plant.</h2>
+    <p class="lead">I'm looking for a Metallurgist, Process Control or Process Data Analyst role in mining and minerals, and I'd be glad to hear from you.</p>
+    <p style="margin-top:26px"><a class="btn" href="https://www.linkedin.com/in/elias-malcolm-albertoa3944817a/">Start a conversation ↗</a></p>
+    <ul class="cl">
+      <li><span class="lbl">Email</span><a href="mailto:e.mal.alberto@gmail.com">e.mal.alberto@gmail.com ↗</a></li>
+      <li><span class="lbl">Phone</span><a href="tel:+260764242355">+260 764 242 255 ↗</a></li>
+      <li><span class="lbl">LinkedIn</span><a href="https://www.linkedin.com/in/elias-malcolm-albertoa3944817a/">linkedin.com/in/elias-malcolm-albertoa3944817a ↗</a></li>
+      <li><span class="lbl">Location</span><span>Solwezi, Zambia · UTC+2</span></li>
+    </ul>
+  </div>
+</section>
+<footer class="wrap">© 2026 Elias Alberto</footer>
+
+<script>
+{
+const projects=[
+ ["apc","Reporting","Process control reporting","APC Utilisation & Availability Dashboards",0,"Management-facing dashboards tracking advanced process control utilisation and availability across the milling, flotation and hydrometallurgical circuits.",["PI System","SQL Server","Power BI"]],
+ ["cascade","Control","Process control secondment","Thickener Cascade Control",0,"Helped implement cascade control and the concentrate transfer strategy on the concentrate handling thickeners, with controller tuning and PI System monitoring tools.",["Cascade control","Tuning","PI Vision"]],
+ ["impact","Monitoring","PI AF Notifications","Critical Impacts Alert",0,"Real-time alert of SAG mill liner damage. High Noise readingd logged as event frames.",["PI AF Analytics","Event Frames","PI Vision"]],
+ ["grind","Monitoring","Grind quality","Grind Spot Check",0,"Operators enter cyclone overflow SGs every two hours across four grinding circuits. PI AF calculates % passing and flags Good, Marginal or Bad grind.",["PI AF","PI Vision"]],
+ ["density","Monitoring","Instrumentation","Densitometer Monitor",0,"PI Vision page for cyclone feed densitometers on three circuits, with alerts when % solids leaves its limits and detection of biased readings.",["PI Vision","Notifications"]],
+ ["leach","Research","Hydrometallurgy","Leaching Copper Sulphides from Tailings",0,"Projects internship study of the factors driving copper sulphide leaching from flotation tailings: ferric ion concentration, pH and temperature, with recommendations for the oxide flotation circuit.",["Test work","Leaching","Flotation"]],
+ ["scatter","Research","APC research","SAG Mill Control Sandbox",1,"Simulated SABC circuit on synthetic data for developing and demonstrating advanced process control.",["Python","Streamlit","MPC"]],
+ ["mill","Research","Mill design","MILLCALC in Python",1,"Porting a classic grinding mill design workbook (AG/SAG, rod, ball and pebble mill sizing) to an open Python app.",["Python","Bond"]]
+];
+const W=300,H=180,CU="#d0783d",MA="#2a9d8a",BL="#5b8fd6";
+const pts=(f,n=60)=>Array.from({length:n},(_,i)=>[12+i*(W-24)/(n-1),f(i)]);
+const path=p=>"M"+p.map(q=>q[0].toFixed(1)+" "+q[1].toFixed(1)).join("L");
+const r=i=>Math.sin(i*1.7)*.5+Math.sin(i*.37)*.8+Math.cos(i*2.9)*.3;
+const frame=(body,dark)=>`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect width="${W}" height="${H}" fill="${dark?'#0a2925':'#ffffff'}"/>${body}</svg>`;
+const lab=(t,d)=>`<text x="14" y="24" font-size="10" fill="${d?'#8fb3ab':'#6b7875'}" font-family="IBM Plex Mono,monospace">${t}</text>`;
+const T={
+ pipe:()=>frame(["PI AF / Web API","Python ETL","SQL Server","Power BI"].map((t,k)=>{const y=34+k*36;return `<rect x="50" y="${y}" width="200" height="26" rx="6" fill="${k==3?CU:'#ffffff14'}" stroke="${k==3?CU:'#2a9d8a'}"/><text x="150" y="${y+17}" font-size="11" text-anchor="middle" fill="${k==3?'#1b0f06':'#e9efec'}" font-family="IBM Plex Mono,monospace">${t}</text>`+(k<3?`<path d="M150 ${y+27}v8" stroke="#8fb3ab" stroke-width="1.5"/><path d="M146 ${y+31}l4 5 4-5" fill="none" stroke="#8fb3ab" stroke-width="1.5"/>`:'')}).join(""),1),
+ apc:()=>frame(lab("APC utilisation %")+["Milling","Flotation","Hydromet"].map((c,k)=>{const v=[88,76,81][k];return `<text x="14" y="${58+k*40}" font-size="11" fill="#3b4846">${c}</text><rect x="86" y="${47+k*40}" width="190" height="14" rx="3" fill="#eef3f0"/><rect x="86" y="${47+k*40}" width="${v*1.9}" height="14" rx="3" fill="${k==1?CU:MA}"/><text x="${80+v*1.9}" y="${58+k*40}" font-size="10" text-anchor="end" fill="#fff">${v}</text>`}).join("")),
+ impact:()=>{const a=pts(i=>95-r(i)*12-(i>28&&i<44?28:0)),b=pts(i=>150-r(i+9)*6-(i>30&&i<42?14:0));
+  return frame(lab("LDL %  /  mic FCP",1)+`<rect x="${12+28*(W-24)/59}" y="32" width="${16*(W-24)/59}" height="140" fill="#e2635a" opacity=".18"/><line x1="12" x2="${W-12}" y1="74" y2="74" stroke="#e2635a" stroke-dasharray="4 3"/><path d="${path(a)}" fill="none" stroke="${CU}" stroke-width="2.2"/><path d="${path(b)}" fill="none" stroke="${MA}" stroke-width="1.8"/>`,1)},
+ grind:()=>{const v=[84,82,77,81];return frame(lab("% passing by circuit")+v.map((x,k)=>`<text x="14" y="${52+k*32}" font-size="11" fill="#3b4846">C${k+1}</text><rect x="44" y="${42+k*32}" width="230" height="13" rx="3" fill="#eef3f0"/><rect x="44" y="${42+k*32}" width="${(x-60)*230/30}" height="13" rx="3" fill="${x<80?CU:MA}"/><text x="${50+(x-60)*230/30}" y="${53+k*32}" font-size="10" fill="#14201e">${x}%</text>`).join(""))},
+ density:()=>frame(lab("cyclone feed % solids",1)+`<rect x="12" y="60" width="${W-24}" height="56" fill="${MA}" opacity=".14"/>`+[0,1,2].map(k=>`<path d="${path(pts(i=>88-r(i+k*7)*(9+k*4)+(k==2&&i>40?26:0)))}" fill="none" stroke="${[BL,CU,"#9fd3c7"][k]}" stroke-width="1.7"/>`).join("")+`<circle cx="${W-24}" cy="138" r="5" fill="#e2635a"/>`,1),
+ cascade:()=>{const sp=pts(i=>i<25?100:76),pv=pts(i=>i<25?100+r(i)*3:76+18*Math.exp(-(i-25)/5)*Math.cos((i-25)/2.2)+r(i)*1.5);return frame(lab("underflow density  SP / PV",1)+`<path d="${path(sp)}" fill="none" stroke="#8fb3ab" stroke-dasharray="4 3"/><path d="${path(pv)}" fill="none" stroke="${CU}" stroke-width="2.2"/>`,1)},
+ table:()=>frame(lab("sample vs limit")+["pH","Cond.","TDS","TSS","Fe"].map((p,k)=>`<text x="16" y="${54+k*25}" font-size="11" fill="#3b4846">${p}</text>`+[0,1,2].map(j=>`<rect x="${86+j*68}" y="${44+k*25}" width="58" height="14" rx="3" fill="${(k+j)%4==3?'#f6d2c0':'#d7ece6'}"/>`).join("")).join("")),
+ leach:()=>frame(lab("Cu dissolution vs time")+[[.9,CU,"high Fe³⁺"],[.62,MA,"mid"],[.38,BL,"low"]].map(([k,c,l])=>{const p=pts(i=>165-k*125*(1-Math.exp(-i/14)),50);return `<path d="${path(p)}" fill="none" stroke="${c}" stroke-width="2.2"/><text x="${W-14}" y="${p[49][1]-5}" font-size="9" text-anchor="end" fill="${c}" font-family="IBM Plex Mono,monospace">${l}</text>`}).join("")),
+ scatter:()=>frame(lab("power kW vs load t",1)+Array.from({length:90},(_,k)=>{const x=20+(k*37%260),y=155-Math.sin((x-20)/260*2.6)*100+r(k)*9;return `<circle cx="${x}" cy="${y.toFixed(1)}" r="2.2" fill="${MA}" opacity=".9"/>`}).join(""),1),
+ mill:()=>frame(`<circle cx="92" cy="94" r="60" fill="none" stroke="#14201e" stroke-width="3"/><path d="M44 124 A60 60 0 0 0 148 114 L118 80 Z" fill="${CU}" opacity=".85"/>`+["Dia     8.5 m","EGL     4.3 m","Speed  75 %Nc","Load    28 %","Power 12.4 MW"].map((t,k)=>`<text x="170" y="${52+k*21}" font-size="11" fill="#14201e" font-family="IBM Plex Mono,monospace">${t}</text>`).join(""))
+};
+const $=id=>document.getElementById(id);
+document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=T[e.dataset.t]());
+$("grid").innerHTML=projects.map(([t,c,k,n,w,d,s])=>`<article class="card"><div class="shot">${T[t]()}</div><span class="lbl">${k}</span><h3>${n}${w?'<span class="wip">In progress</span>':''}</h3><p>${d}</p><span class="tags">${s.join(" · ")}</span></article>`).join("");
+$("focus").innerHTML=["Comminution & flotation performance","Hydrometallurgy","Metal accounting data reporting","APC support & regulatory control","Plant surveys & sampling","Statistical process monitoring"].map((f,i)=>`<li><span>${f}</span><span>0${i+1}</span></li>`).join("");
+$("edu").innerHTML=[["BEng Metallurgical Engineering<small>University of Zambia</small>","2019–2023"],["Machine Learning Specialization<small>DeepLearning.AI & Stanford Online</small>","Cert"],["PI System Basics; Developing with the PI System<small>OSIsoft (AVEVA)</small>","Cert"],["Microsoft AI & ML Engineering<small>Microsoft</small>","Cert"]].map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join("");
+const chips=(id,a)=>$(id).innerHTML=a.map(x=>`<span>${x}</span>`).join("");
+chips("plant",["PI AF","PI Vision","PI DataLink","PI Web API","PI Builder","Citect","Siemens PCS7","RtDuet"]);
+chips("stack",["Python","pandas","SQL Server","T-SQL","Databricks","Power BI","Azure","Excel"]);
+const K="Kansanshi Mining Plc (First Quantum Minerals) · Solwezi, Zambia";
+const jobs=[
+ ["Sep – Dec 2026","Data Analysis and Data Reporting",0,K,["Built end-to-end automated reporting pipelines (PI Web API/PI Connect→ Python ETL → SQL Server → Power BI) for Process Control & Metallurgical Accounting.","Developed management-facing APC utilisation and availability dashboards across milling, flotation and hydrometallurgy.","Built PI AF Analytics, event frames and PI Vision displays for real-time process monitoring.","Validated data in daily, weekly and monthly process control and metal accounting reports."]],
+ ["Aug 2024 – Aug 2026","Intergrated Operations",0,K,["Monitored, controlled and optimised concentrator operations for target mill throughput and maximum copper and gold recovery.","Used Citect, Siemens PCS7 and real-time plant data to catch process deviations; logged downtime events in RtDuet.","Seconded to Process Control: implemented cascade control and the concentrate transfer strategy on the concentrate handling thickeners, tuned controllers and built PI System monitoring tools."]],
+ ["Sep 2023 – Jul 2024","Internship - Concentrator",0,K,["Carried out cyclone grind checks and SAG and ball mill charging.","Performed reagent strength analysis, supported flotation test work and took part in plant surveys and sampling campaigns."]],
+ ["Jan – Mar 2022","Metallurgy Vacation Work",0,K,["Ran a hydrometallurgical optimisation project on leaching copper sulphides from flotation tailings, testing ferric ion concentration, pH and temperature.","Produced optimisation recommendations for the oxide flotation circuit."]]
+];
+$("jobs").innerHTML=jobs.map(([d,t,c,co,b])=>`<div class="job"><span class="lbl">${d}</span><div><h3>${t}${c?'<span class="now">Current</span>':''}</h3><div class="co">${co}</div><ul>${b.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>`).join("");
+}
+</script>
+</body>
+</html>
+
